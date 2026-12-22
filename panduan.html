@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan Penggunaan Aplikasi</title>
+    <link rel="stylesheet" href="panduan.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Panduan</h1>
+        <div class="search-wrapper">
+            <input
+                type="search"
+                id="searchInput"
+                class="search-input"
+                placeholder="Cari penjelasan fitur..."
+                aria-label="Cari penjelasan fitur"
+            >
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Hapus pencarian" hidden>&times;</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="guide-list" class="guide-grid">
+            <!-- 20 item panduan akan di-generate otomatis oleh panduan.js -->
+        </div>
+        <p id="empty-state" class="empty-state" hidden>Tidak ada panduan yang cocok dengan kata kunci tersebut.</p>
+    </main>
+
+    <!-- Modal Lightbox untuk Zoom Gambar -->
+    <div id="imageModal" class="modal">
+        <span class="close-btn">&times;</span>
+        <div class="modal-controls">
+            <button id="zoomInBtn" title="Perbesar">+</button>
+            <button id="zoomOutBtn" title="Perkecil">-</button>
+            <button id="resetZoomBtn" title="Reset">Reset</button>
+        </div>
+        <div class="modal-content-wrapper">
+            <img class="modal-content" id="modalImg" src="" alt="Preview Gambar">
+        </div>
+        <div id="modalCaption"></div>
+    </div>
+
+    <script src="panduan.js"></script>
+</body>
+</html>
